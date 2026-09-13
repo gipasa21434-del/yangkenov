@@ -1,0 +1,831 @@
+{
+  "site": {
+    "artist": "Yang Kenov",
+    "heroTitle": "Yang Kenov",
+    "bio": "Музыка, визуал и видео Yang Kenov.",
+    "contact": "",
+    "vk": "https://vk.ru/yk_muzic",
+    "telegram": "https://t.me/kenovmoments",
+    "yandex": "https://music.yandex.ru/artist/13515972",
+    "youtube": "https://www.youtube.com/"
+  },
+  "tracks": [
+    {
+      "title": "Танцуй на мне малышка",
+      "artist": "Yang Kenov",
+      "album": "Танцуй на мне малышка",
+      "cover": "/uploads/1789201008656-527649403a.jpg",
+      "src": "/uploads/initial-track-1.mp3",
+      "builtin": true,
+      "id": "dadd17b6360a645b"
+    },
+    {
+      "title": "Простой",
+      "artist": "Yang Kenov",
+      "album": "Простой",
+      "cover": "/uploads/1789201024205-5118aeff3f.jpg",
+      "src": "/uploads/initial-track-2.mp3",
+      "builtin": true,
+      "id": "bf7504d8f99ce62c"
+    },
+    {
+      "title": "По Москве",
+      "artist": "Yang Kenov",
+      "album": "По Москве",
+      "cover": "/uploads/1789201037023-7ec4e6b2da.jpg",
+      "src": "/uploads/initial-track-3.mp3",
+      "builtin": true,
+      "id": "eb48e5adf5d38578"
+    },
+    {
+      "title": "Не набирай",
+      "artist": "Yang Kenov",
+      "album": "Не Набирай",
+      "cover": "/uploads/1789201052521-0d6fd922d0.jpg",
+      "src": "/uploads/initial-track-4.mp3",
+      "builtin": true,
+      "id": "51474005fa923892"
+    },
+    {
+      "title": "Не могу один 2",
+      "artist": "Yang Kenov",
+      "album": "Не могу один 2",
+      "cover": "/uploads/1789201068828-709f4e5efb.jpg",
+      "src": "/uploads/initial-track-5.mp3",
+      "builtin": true,
+      "id": "005834b9d0c96218"
+    },
+    {
+      "title": "Кем мы стали",
+      "artist": "Yang Kenov",
+      "album": "Кем мы стали",
+      "cover": "/uploads/1789201078797-198b177d4c.jpg",
+      "src": "/uploads/initial-track-6.mp3",
+      "builtin": true,
+      "id": "4ef8466058b65350"
+    },
+    {
+      "title": "Во тьме",
+      "artist": "Yang Kenov",
+      "album": "Во тьме",
+      "cover": "/uploads/1789201091100-8982b6d717.jpg",
+      "src": "/uploads/initial-track-7.mp3",
+      "builtin": true,
+      "id": "db4e7ca1fbc8e3a8"
+    },
+    {
+      "title": "Танцуй на мне малышка (Remix)",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Танцуй на мне малышка (Remix)",
+      "cover": "/uploads/1789201102843-bfc0f08ac1.jpg",
+      "src": "/uploads/initial-track-8.mp3",
+      "builtin": true,
+      "id": "565cc964f54d3b15"
+    },
+    {
+      "title": "Тратить",
+      "artist": "Yang Kenov, Back Prooff",
+      "album": "Тратить",
+      "cover": "/uploads/1789201114126-3c3db42fb7.jpg",
+      "src": "/uploads/initial-track-9.mp3",
+      "builtin": true,
+      "id": "afd1c9fdad7606fc"
+    },
+    {
+      "title": "Зима",
+      "artist": "Yang Kenov, IRGA HONG",
+      "album": "Зима",
+      "cover": "/uploads/1789201151174-2f50fd3a20.jpg",
+      "src": "/uploads/initial-track-10.mp3",
+      "builtin": true,
+      "id": "c14a97aa7ef9316d"
+    },
+    {
+      "title": "Танго",
+      "artist": "Yang Kenov, Killmee",
+      "album": "Странное время 2",
+      "cover": "/uploads/1789201169071-d86f209268.jpg",
+      "src": "/uploads/initial-track-11.mp3",
+      "builtin": true,
+      "id": "e984741225a526fc"
+    },
+    {
+      "title": "Ты не поверишь",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "True Love",
+      "cover": "/uploads/1789201183495-f4a0666709.jpg",
+      "src": "/uploads/initial-track-12.mp3",
+      "builtin": true,
+      "id": "d38a7ab2bd201dc9"
+    },
+    {
+      "title": "Полюбила МДК",
+      "artist": "Yang Kenov feat. Скриптонит",
+      "album": "Полюбила МДК",
+      "cover": "/uploads/1789201210013-3c41775674.png",
+      "src": "/uploads/initial-track-13.mp3",
+      "builtin": true,
+      "id": "c4d833c0f1434cbe"
+    },
+    {
+      "title": "Чувства",
+      "artist": "Yang Kenov, Back Prooff, Тоша Туманов",
+      "album": "Чувства",
+      "cover": "/uploads/1789201227755-a0e9209dfe.jpg",
+      "src": "/uploads/initial-track-14.mp3",
+      "builtin": true,
+      "id": "ae55823e81bf9141"
+    },
+    {
+      "id": "9654cb3f8e64b7b6",
+      "title": "Не могу один",
+      "artist": "Yang Kenov",
+      "album": "Не могу один",
+      "src": "/uploads/1789187969452-cce675e0e2.mp3",
+      "cover": "/uploads/1789201265701-e05c2ca7d0.jpg",
+      "builtin": false
+    },
+    {
+      "id": "4ec315e94d9a4cd9",
+      "title": "DOLBAEB",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188010127-8bca4d3a6f.mp3",
+      "cover": "/uploads/1789201313422-40a3bb11c4.jpg",
+      "builtin": false
+    },
+    {
+      "id": "444c1889196483b4",
+      "title": "Меня Зовут ЯН",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188026714-a8a4cf1b9b.mp3",
+      "cover": "/uploads/1789201342517-303e0a7dd4.jpg",
+      "builtin": false
+    },
+    {
+      "id": "5cbf7d390e379bb2",
+      "title": "Лапал (ft exelencess)",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Странное время",
+      "src": "/uploads/1789188125142-d3795d86d0.mp3",
+      "cover": "/uploads/1789201374589-545d5ad862.jpg",
+      "builtin": false
+    },
+    {
+      "id": "387c98d11e96180f",
+      "title": "Message",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188147368-fdc96d54d6.mp3",
+      "cover": "/uploads/1789201388149-93a5db45ed.jpg",
+      "builtin": false
+    },
+    {
+      "id": "2960f384374b06cf",
+      "title": "Думала",
+      "artist": "Yang Kenov",
+      "album": "Последнее слово",
+      "src": "/uploads/1789188167072-06933acc95.mp3",
+      "cover": "/uploads/1789201408605-ba81b9340d.jpg",
+      "builtin": false
+    },
+    {
+      "id": "227fa3cb596f5b44",
+      "title": "Диск режет",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188197168-4c85359546.mp3",
+      "cover": "/uploads/1789201457980-e27d9c2d16.jpg",
+      "builtin": false
+    },
+    {
+      "id": "1f258e2dd896756c",
+      "title": "STERVA (ROCK)",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Странное время",
+      "src": "/uploads/1789188235833-d660c0e5cb.mp3",
+      "cover": "/uploads/1789201483398-b32759c942.jpg",
+      "builtin": false
+    },
+    {
+      "id": "a38fe607fc9c16fe",
+      "title": "One Tio",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188255953-d400db7e76.wav",
+      "cover": "/uploads/1789201498476-bdb897adb8.jpg",
+      "builtin": false
+    },
+    {
+      "id": "3dc4bd525afd9f08",
+      "title": "Ball 2.0",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188280361-d03f3be6eb.wav",
+      "cover": "/uploads/1789201516231-c77756c839.jpg",
+      "builtin": false
+    },
+    {
+      "id": "ccae1cd5a954b137",
+      "title": "Я тупой",
+      "artist": "Yang Kenov, Егор Крид",
+      "album": "Странное время 2",
+      "src": "/uploads/1789188309576-2ba1ccbe2e.mp3",
+      "cover": "/uploads/1789201539596-ccc2225481.jpg",
+      "builtin": false
+    },
+    {
+      "id": "5255ccc441d9bed7",
+      "title": "Golden Watch",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789188358915-e42f7879ad.wav",
+      "cover": "/uploads/1789201557382-0fc87ed63c.jpg",
+      "builtin": false
+    },
+    {
+      "id": "481731d4a8a09462",
+      "title": "По приколу",
+      "artist": "Yang Kenov, Black Palladium",
+      "album": "По приколу",
+      "src": "/uploads/1789188502999-ab214f3db4.mp3",
+      "cover": "/uploads/1789201625223-46120864a0.jpg",
+      "builtin": false
+    },
+    {
+      "id": "3b8e4c3de4839239",
+      "title": "Летний вайб",
+      "artist": "Yang Kenov",
+      "album": "Сборник летних хитов",
+      "src": "/uploads/1789188539864-016568af6b.mp3",
+      "cover": "/uploads/1789201669299-2b0560916b.jpg",
+      "builtin": false
+    },
+    {
+      "id": "b7e20bb63eecd661",
+      "title": "Bad Man",
+      "artist": "Yang Kenov",
+      "album": "Bad Man",
+      "src": "/uploads/1789188578160-f640598e3a.mp3",
+      "cover": "/uploads/1789201707486-829da392d6.jpg",
+      "builtin": false
+    },
+    {
+      "id": "4623e82358e5ded3",
+      "title": "Как Мы горим",
+      "artist": "Yang Kenov",
+      "album": "True Love",
+      "src": "/uploads/1789188618552-a1edf5deac.mp3",
+      "cover": "/uploads/1789201728150-654c77e4e6.jpg",
+      "builtin": false
+    },
+    {
+      "id": "b06921cde72bfd4a",
+      "title": "Не понимал",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789188782564-ed64058b0b.mp3",
+      "cover": "/uploads/1789201748631-49e2546c7d.jpg",
+      "builtin": false
+    },
+    {
+      "id": "5d29725ca4977522",
+      "title": "Daleko",
+      "artist": "Yang Kenov, ТАНЯ МОНО",
+      "album": "DALEKO",
+      "src": "/uploads/1789188847304-dad2b3362b.wav",
+      "cover": "/uploads/1789201815639-9a88dc9e68.jpg",
+      "builtin": false
+    },
+    {
+      "id": "901867badee08a02",
+      "title": "Зачем ты врешь?",
+      "artist": "Yang Kenov",
+      "album": "Зачем ты врешь?",
+      "src": "/uploads/1789188941935-1b706a0cc3.mp3",
+      "cover": "/uploads/1789201851247-d4bdf95bec.jpg",
+      "builtin": false
+    },
+    {
+      "id": "45fb4de59f505f5a",
+      "title": "Ты как дождь",
+      "artist": "Yang Kenov",
+      "album": "Ты как дождь",
+      "src": "/uploads/1789188988495-254918ea26.mp3",
+      "cover": "/uploads/1789201896381-1bb5e4c8a7.jpg",
+      "builtin": false
+    },
+    {
+      "id": "5ad12763563aad6c",
+      "title": "Потерянный город",
+      "artist": "Yang Kenov",
+      "album": "Потерянный город",
+      "src": "/uploads/1789189055807-ebf2d184a6.mp3",
+      "cover": "/uploads/1789201991872-ca36523b6b.jpg",
+      "builtin": false
+    },
+    {
+      "id": "8b0071f591342a6b",
+      "title": "Дядя Боря",
+      "artist": "Yang Kenov, IRGA HONG, ZLATA",
+      "album": "Дядя Боря",
+      "src": "/uploads/1789189088193-30f4c63536.mp3",
+      "cover": "/uploads/1789202036117-fd1026fd39.jpg",
+      "builtin": false
+    },
+    {
+      "id": "05d22357653ae958",
+      "title": "На-На-На",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789189127759-1fe769f3c7.mp3",
+      "cover": "/uploads/1789202062165-d26f9f3b99.jpg",
+      "builtin": false
+    },
+    {
+      "id": "63efcc5a503a6f19",
+      "title": "Game Time",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789189182609-dea8e04f11.mp3",
+      "cover": "/uploads/1789202092318-8064c6a723.jpg",
+      "builtin": false
+    },
+    {
+      "id": "b9baceb678d021f5",
+      "title": "Вали",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789189205680-e4f2ee84ca.mp3",
+      "cover": "/uploads/1789202105182-e7bfe40c4a.jpg",
+      "builtin": false
+    },
+    {
+      "id": "71ebcef827ddb17c",
+      "title": "Тратить (Remix)",
+      "artist": "Yang Kenov,Back Proof",
+      "album": "Тратить Remix",
+      "src": "/uploads/1789189392609-fb45f336b4.mp3",
+      "cover": "/uploads/1789202348853-72bfc09aec.jpg",
+      "builtin": false
+    },
+    {
+      "id": "fdb522860babb5e1",
+      "title": "Лагерь Уголек",
+      "artist": "Yang Kenov",
+      "album": "Шансон",
+      "src": "/uploads/1789189426320-8b7d586100.mp3",
+      "cover": "/uploads/1789202375432-5cb7116255.jpg",
+      "builtin": false
+    },
+    {
+      "id": "24e08ac545680b52",
+      "title": "Выпускной",
+      "artist": "Yang Kenov, Гречка",
+      "album": "Выпускной",
+      "src": "/uploads/1789189463233-3f3e24e8cd.mp3",
+      "cover": "/uploads/1789202405173-8d00c134b5.jpg",
+      "builtin": false
+    },
+    {
+      "id": "af9f21402912a170",
+      "title": "Сколько",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789189495641-9989beae74.mp3",
+      "cover": "/uploads/1789202420375-b35923f885.jpg",
+      "builtin": false
+    },
+    {
+      "id": "ffacc78c733332bc",
+      "title": "2024",
+      "artist": "Yang Kenov",
+      "album": "2024",
+      "src": "/uploads/1789189529248-b61ac31298.mp3",
+      "cover": "/uploads/1789202452212-3f6fad7b41.jpg",
+      "builtin": false
+    },
+    {
+      "id": "af6f8e3db7fe1cc5",
+      "title": "Холодок",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Последнее слово",
+      "src": "/uploads/1789189576928-c188f648fb.mp3",
+      "cover": "/uploads/1789202475535-a4edcdf9a4.jpg",
+      "builtin": false
+    },
+    {
+      "id": "2bca262a67fa3d72",
+      "title": "Play Karter",
+      "artist": "Yang Kenov, Тоша Туманов, Avel",
+      "album": "Империя чувств",
+      "src": "/uploads/1789189610792-77ec6ed829.mp3",
+      "cover": "/uploads/1789202751693-72a3f9c839.jpg",
+      "builtin": false
+    },
+    {
+      "id": "ffd7d934d479d823",
+      "title": "Diego",
+      "artist": "Yang Kenov",
+      "album": "Diego",
+      "src": "/uploads/1789189645056-4624f7926a.mp3",
+      "cover": "/uploads/1789202722984-57020e8521.jpg",
+      "builtin": false
+    },
+    {
+      "id": "260ec8fd2ddc5f79",
+      "title": "CLS",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Империя Чувств",
+      "src": "/uploads/1789189692566-fca4b63ceb.mp3",
+      "cover": "/uploads/1789202689399-aee85d51e0.jpg",
+      "builtin": false
+    },
+    {
+      "id": "d69489f699965797",
+      "title": "Ты не поверишь",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "True Love",
+      "src": "/uploads/1789189740713-e9884e5452.mp3",
+      "cover": "/uploads/1789202666255-09ef185c69.jpg",
+      "builtin": false
+    },
+    {
+      "id": "24a01b8be9d6e896",
+      "title": "Dirty Style",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Империя чувств",
+      "src": "/uploads/1789189783721-86bcbaa8ce.mp3",
+      "cover": "/uploads/1789202630087-3386d2d409.jpg",
+      "builtin": false
+    },
+    {
+      "id": "5750206c862d8a79",
+      "title": "I PIZ9ATYI",
+      "artist": "Yang Kenov",
+      "album": "I PIZ9ATYI",
+      "src": "/uploads/1789189813528-bfb21165c6.mp3",
+      "cover": "/uploads/1789202581511-694446d4fa.jpg",
+      "builtin": false
+    },
+    {
+      "id": "f9ed7114ba3eebd0",
+      "title": "Королева",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "True Love",
+      "src": "/uploads/1789189857081-7b6056866c.mp3",
+      "cover": "/uploads/1789202554431-a2a8621573.jpg",
+      "builtin": false
+    },
+    {
+      "id": "a8be827596212f31",
+      "title": "Пассивка",
+      "artist": "Yang Kenov",
+      "album": "Странное время",
+      "src": "/uploads/1789189885713-32c1f3e340.mp3",
+      "cover": "/uploads/1789202528175-a7e9208487.jpg",
+      "builtin": false
+    },
+    {
+      "id": "f3233faa4f223bd8",
+      "title": "Freestyle",
+      "artist": "Yang Kenov",
+      "album": "Freestyle",
+      "src": "/uploads/1789189908983-cb2b5e8884.mp3",
+      "cover": "/uploads/1789202507767-138294077a.jpg",
+      "builtin": false
+    },
+    {
+      "id": "17dc0da131937661",
+      "title": "ОДНО И ТОЖЕ",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190018089-1fd903e1bf.mp3",
+      "cover": "/uploads/1789202309933-e14cbf1c5e.jpg",
+      "builtin": false
+    },
+    {
+      "id": "3c24879a2e3baf04",
+      "title": "на полную",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190132792-341c2a2d58.wav",
+      "cover": "/uploads/1789202292324-94053ae296.jpg",
+      "builtin": false
+    },
+    {
+      "id": "27627dadcca827c1",
+      "title": "Что мы наделали",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190150248-696ad2a435.wav",
+      "cover": "/uploads/1789202266783-e39828a1e1.jpg",
+      "builtin": false
+    },
+    {
+      "id": "d9a6840999fbfdcd",
+      "title": "Scarc (а я и не знал)",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190174554-7832b10ca5.wav",
+      "cover": "/uploads/1789202245127-1805cdb250.jpg",
+      "builtin": false
+    },
+    {
+      "id": "713640aaf7cec4ef",
+      "title": "Тебе наврал",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190194247-e842f897d4.wav",
+      "cover": "/uploads/1789202224055-c842fdc313.jpg",
+      "builtin": false
+    },
+    {
+      "id": "62a3dc619358bfa7",
+      "title": "Не буду",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190206865-4fb8884f13.wav",
+      "cover": "/uploads/1789202211263-1cfd403c9b.jpg",
+      "builtin": false
+    },
+    {
+      "id": "75fcd15616e79243",
+      "title": "Закрой свой рот",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190225746-bd15f0c52b.wav",
+      "cover": "/uploads/1789202196935-53b2a11be5.jpg",
+      "builtin": false
+    },
+    {
+      "id": "4320a37e94010e1e",
+      "title": "Буду",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190238073-e07bd5cdaa.wav",
+      "cover": "/uploads/1789202178302-30aef57ecb.jpg",
+      "builtin": false
+    },
+    {
+      "id": "bae2c91e13ebdb5b",
+      "title": "Ты захочешь обнять",
+      "artist": "Yang Kenov, IRGA HONG",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190259288-df799ea53a.wav",
+      "cover": "/uploads/1789202164512-aed04588ad.jpg",
+      "builtin": false
+    },
+    {
+      "id": "784ad8a43d4f5cd5",
+      "title": "Батарейка",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190272129-020f7a2839.wav",
+      "cover": "/uploads/1789202137774-09adfc0565.jpg",
+      "builtin": false
+    },
+    {
+      "id": "eb80bfdddffc7560",
+      "title": "Плевать",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789190285425-6f6bd04332.wav",
+      "cover": "/uploads/1789202124422-20c0804448.jpg",
+      "builtin": false
+    },
+    {
+      "id": "247a4aa3d663ed1a",
+      "title": "Не забывай",
+      "artist": "Yang Kenov",
+      "album": "True Love",
+      "src": "/uploads/1789190398250-fc11b67092.mp3",
+      "cover": "/uploads/1789200936453-dd3d4e2bf4.jpg",
+      "builtin": false
+    },
+    {
+      "id": "2efb39a6c64881d0",
+      "title": "Как было нам в 16",
+      "artist": "Yang Kenov",
+      "album": "True Love",
+      "src": "/uploads/1789190492035-f57d22e059.mp3",
+      "cover": "/uploads/1789200899933-be9e73a49f.jpg",
+      "builtin": false
+    },
+    {
+      "id": "b17b255e5cd22ba0",
+      "title": "Голос Толп",
+      "artist": "Yang Kenov",
+      "album": "Голос Толп",
+      "src": "/uploads/1789190645227-39d8faf4d6.mp3",
+      "cover": "/uploads/1789200866365-1d4d42f4f2.jpg",
+      "builtin": false
+    },
+    {
+      "id": "efb308262bdc6668",
+      "title": "Миллион Алых роз",
+      "artist": "Yang Kenov",
+      "album": "Миллион Алых роз",
+      "src": "/uploads/1789190796073-7fbaf445d9.mp3",
+      "cover": "/uploads/1789200815788-4f21df6c21.jpg",
+      "builtin": false
+    },
+    {
+      "id": "8b9c846ec767f567",
+      "title": "2 persa",
+      "artist": "Yang Kenov",
+      "album": "2 persa",
+      "src": "/uploads/1789190886296-7b001e24eb.mp3",
+      "cover": "/uploads/1789200776108-881f08ba3d.jpg",
+      "builtin": false
+    },
+    {
+      "id": "a2990f49df39652c",
+      "title": "Малышка",
+      "artist": "Yang Kenov, JR.FORMULEVICH",
+      "album": "Последнее слово",
+      "src": "/uploads/1789191074033-7db3f55ea8.mp3",
+      "cover": "/uploads/1789200729972-aae2e32b82.jpg",
+      "builtin": false
+    },
+    {
+      "id": "8cb4e74cbea4f9e4",
+      "title": "Переверну ",
+      "artist": "Yang Kenov",
+      "album": "Последнее слово",
+      "src": "/uploads/1789191162898-7efe2cdc5a.mp3",
+      "cover": "/uploads/1789200696988-a90c917d3a.jpg",
+      "builtin": false
+    },
+    {
+      "id": "4ad5d9710306073c",
+      "title": "Люби Меня",
+      "artist": "Yang Kenov feat Vilya",
+      "album": "Люби Меня",
+      "src": "/uploads/1789191346523-12eb739c24.mp3",
+      "cover": "/uploads/1789200677493-38423c97c2.jpg",
+      "builtin": false
+    },
+    {
+      "id": "dbd295ca71879d06",
+      "title": "Дружба",
+      "artist": "Yang Kenov, Барбарики",
+      "album": "Дружба",
+      "src": "/uploads/1789191399161-be5bf4be45.mp3",
+      "cover": "/uploads/1789200642773-473dfb53ed.jpg",
+      "builtin": false
+    },
+    {
+      "id": "4a03387839b2474f",
+      "title": "На Титаните",
+      "artist": "Yang Kenov, Лолита",
+      "album": "На Титанике",
+      "src": "/uploads/1789191448345-faaa32f66b.mp3",
+      "cover": "/uploads/1789200621021-5f41c0e6ed.jpg",
+      "builtin": false
+    },
+    {
+      "id": "8820b86e627ba4a4",
+      "title": "Без тебя никто",
+      "artist": "Yang Kenov",
+      "album": "Несчастный дом",
+      "src": "/uploads/1789191493401-84bb207d5d.mp3",
+      "cover": "/uploads/1789200595916-86414c5012.jpg",
+      "builtin": false
+    },
+    {
+      "id": "f663b3eb263469cd",
+      "title": "Кирилл Vibe",
+      "artist": "Yang Kenov",
+      "album": "Кирилл Vibe",
+      "src": "/uploads/1789191827322-a508e5510f.mp3",
+      "cover": "/uploads/1789200571981-270f129f1d.jpg",
+      "builtin": false
+    },
+    {
+      "id": "259e9aaae46e2b4a",
+      "title": "Песня про любовь",
+      "artist": "Yang Kenov",
+      "album": "Песня про любовь",
+      "src": "/uploads/1789191853113-e08a7e01d7.mp3",
+      "cover": "/uploads/1789200539637-57d477ce64.jpg",
+      "builtin": false
+    },
+    {
+      "id": "ddb90db0ddfe72f6",
+      "title": "Alo",
+      "artist": "Yang Kenov",
+      "album": "Alo",
+      "src": "/uploads/1789191895681-c5f18a3c2d.mp3",
+      "cover": "/uploads/1789200518125-51bb6fb259.jpg",
+      "builtin": false
+    },
+    {
+      "id": "a56ece2dd97321ef",
+      "title": "Делай просто (Deluxe)",
+      "artist": "Yang Kenov",
+      "album": "Странное время 2",
+      "src": "/uploads/1789192102341-3072dcf5e3.mp3",
+      "cover": "/uploads/1789200503636-7310059e9f.jpg",
+      "builtin": false
+    },
+    {
+      "id": "86094d6bac7b6ffb",
+      "title": "Танцуй",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "Странное время 2",
+      "src": "/uploads/1789192144115-2fa2d96439.mp3",
+      "cover": "/uploads/1789200473789-079e981402.jpg",
+      "builtin": false
+    },
+    {
+      "id": "ced7cc55576a676c",
+      "title": "Не верю",
+      "artist": "Yang Kenov",
+      "album": "Странное время 2",
+      "src": "/uploads/1789192196141-8677a280be.mp3",
+      "cover": "/uploads/1789200449364-5e1eb71a09.jpg",
+      "builtin": false
+    },
+    {
+      "id": "2714dfae7c32a85a",
+      "title": "Выше",
+      "artist": "Yang Kenov",
+      "album": "Странное время 2",
+      "src": "/uploads/1789192269149-fc324846a5.mp3",
+      "cover": "/uploads/1789200430541-50fe4e0afa.jpg",
+      "builtin": false
+    },
+    {
+      "id": "44381b32733f7bf5",
+      "title": "Ball ",
+      "artist": "Yang Kenov,Тоша Туманов",
+      "album": "Странное время 2",
+      "src": "/uploads/1789192315411-8a3f6cd43b.wav",
+      "cover": "/uploads/1789200385037-6038f93742.jpg",
+      "builtin": false
+    },
+    {
+      "id": "67053cd659baafcd",
+      "title": "5 minutes",
+      "artist": "Yang Kenov",
+      "album": "Страное время 2",
+      "src": "/uploads/1789192352398-9ee0273907.mp3",
+      "cover": "/uploads/1789200343206-c943e49076.jpg",
+      "builtin": false
+    },
+    {
+      "id": "87fd1d7825345fb6",
+      "title": "Deltoplan",
+      "artist": "Yang Kenov, Тоша Туманов",
+      "album": "True Love",
+      "src": "/uploads/1789192533309-805e1ad928.mp3",
+      "cover": "/uploads/1789200259783-1a4e52b225.jpg",
+      "builtin": false
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "youtubeId": "qyiSbFfpzUM",
+      "title": "Видео Yang Kenov — 01"
+    },
+    {
+      "id": "v2",
+      "youtubeId": "UUX-KxQL8fI",
+      "title": "Видео Yang Kenov — 02"
+    },
+    {
+      "id": "v3",
+      "youtubeId": "vmoqUg1OeJU",
+      "title": "Видео Yang Kenov — 03"
+    },
+    {
+      "id": "v4",
+      "youtubeId": "y63B1gz0cew",
+      "title": "Видео Yang Kenov — 04"
+    },
+    {
+      "id": "v5",
+      "youtubeId": "Fdm_Se7LxpE",
+      "title": "Видео Yang Kenov — 05"
+    },
+    {
+      "id": "v6",
+      "youtubeId": "zh9_J9CtrXU",
+      "title": "Видео Yang Kenov — 06"
+    },
+    {
+      "id": "v7",
+      "youtubeId": "xVnC_e56Ijc",
+      "title": "Видео Yang Kenov — 07"
+    },
+    {
+      "id": "v8",
+      "youtubeId": "DZGFRm5sxbk",
+      "title": "Видео Yang Kenov — 08"
+    }
+  ],
+  "photos": []
+}

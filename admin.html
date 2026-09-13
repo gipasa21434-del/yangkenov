@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yang Kenov — Админка</title>
+<style>
+:root{--bg:#080810;--card:#141420;--line:#2b2b3d;--text:#f7f7fb;--muted:#9ea0b2;--accent:#865cff;--danger:#d43d60}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0,#24103b,transparent 35%),var(--bg);color:var(--text);font-family:Arial,sans-serif}
+main{max-width:1150px;margin:auto;padding:25px 16px 60px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:15px 0;box-shadow:0 15px 50px #0005}
+input,textarea,button{font:inherit;width:100%;padding:11px 12px;margin:5px 0 10px;border-radius:10px;border:1px solid #3b3b50;background:#0d0d15;color:#fff}textarea{min-height:110px;resize:vertical}button{background:linear-gradient(100deg,#865cff,#4faeff);border:0;font-weight:800;cursor:pointer}button:hover{filter:brightness(1.12);transform:translateY(-1px)}.danger{background:var(--danger)}.secondary{background:#29293a}.small{width:auto;padding:9px 12px}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hidden{display:none!important}nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}nav button{width:auto}.item{border-top:1px solid var(--line);padding:15px 0;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}.muted{color:var(--muted);font-size:13px}.actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.actions button{width:auto;margin:0}.edit{background:#30304a}.preview{width:65px;height:65px;object-fit:cover;border-radius:10px;vertical-align:middle;margin-right:10px}.status{min-height:20px;color:#7ff0bd}.hint{color:#9ea0b2;font-size:12px;line-height:1.5}.listSearch{margin:0 0 12px}.listSearch input{margin:0}.trackAdminItem{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}.trackPlayer{margin-top:10px;width:100%;height:38px}.trackMeta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.coverThumb{width:58px;height:58px;object-fit:cover;border-radius:10px;background:#0d0d15;border:1px solid #333}.editBox{grid-column:1/-1;background:#0d0d15;border:1px solid #333;border-radius:14px;padding:14px;margin-top:5px}.editBox label{display:block;color:#9ea0b2;font-size:12px;margin:5px 0 2px}
+@media(max-width:700px){.row{grid-template-columns:1fr}.item{grid-template-columns:1fr}.actions{justify-content:flex-start}.top{align-items:flex-start}}
+</style></head>
+<body><main>
+<div class="top"><div><h1>Yang Kenov — Админка</h1><div class="muted">Полное управление содержимым сайта</div></div><div class="actions"><button class="secondary small" onclick="location.href='/'">Открыть сайт</button><button class="secondary small" onclick="logout()">Выйти</button></div></div>
+
+<div id="login" class="card"><h2>Вход</h2><input id="pass" type="password" placeholder="Пароль"><button onclick="login()">Войти</button><div id="lm"></div></div>
+
+<section id="app" class="hidden">
+<nav>
+<button onclick="tab('music',this)">🎵 Музыка</button>
+<button onclick="tab('video',this)">🎬 Видео</button>
+<button onclick="tab('photos',this)">🖼 Фото</button>
+<button onclick="tab('site',this)">✏️ Информация</button>
+</nav>
+
+<div id="music">
+<div class="card"><h2>Добавить трек</h2><form id="tf"><div class="row"><input name="title" placeholder="Название" required><input name="artist" value="Yang Kenov" placeholder="Исполнитель"></div><input name="album" placeholder="Альбом"><label>Обложка</label><input name="cover" type="file" accept="image/*"><label>Аудио</label><input name="audio" type="file" accept="audio/*" required><button>Добавить трек</button></form></div>
+<div class="card"><h2>Все треки</h2><div class="listSearch"><input id="adminTrackSearch" type="search" placeholder="Поиск по названию, исполнителю или альбому…" autocomplete="off"></div><div id="tracks"></div></div>
+</div>
+
+<div id="video" class="hidden">
+<div class="card"><h2>Добавить видео</h2><form id="vf"><input name="title" placeholder="Название" required><input name="youtube" placeholder="YouTube-ссылка или ID" required><button>Добавить видео</button></form></div>
+<div class="card"><h2>Все видео</h2><div id="videos"></div></div>
+</div>
+
+<div id="photos" class="hidden">
+<div class="card"><h2>Добавить фото</h2><form id="pf"><input name="title" placeholder="Подпись"><input name="photo" type="file" accept="image/*" required><button>Добавить фото</button></form></div>
+<div class="card"><h2>Галерея</h2><div id="photoList"></div></div>
+</div>
+
+<div id="site" class="hidden">
+<div class="card"><h2>Основная информация</h2><form id="sf">
+<div class="row"><input name="artist" placeholder="Имя артиста"><input name="heroTitle" placeholder="Главный заголовок"></div>
+<textarea name="bio" placeholder="Биография"></textarea><input name="contact" placeholder="Контакт">
+<div class="row"><input name="vk" placeholder="VK"><input name="telegram" placeholder="Telegram"><input name="yandex" placeholder="Яндекс Музыка"><input name="youtube" placeholder="YouTube"></div>
+<button>Сохранить информацию</button></form></div>
+</div>
+<div id="msg" class="status"></div>
+</section></main>
+
+<script>
+let token=localStorage.ykToken||"";
+const $=id=>document.getElementById(id);
+async function api(url,opt={}){opt.headers={...(opt.headers||{}),...(token?{Authorization:"Bearer "+token}:{})};const r=await fetch(url,opt);let d={};try{d=await r.json()}catch{}if(r.status===401){logout(false);throw Error("Сессия истекла. Введите пароль ещё раз.")}if(!r.ok)throw Error(d.error||"Ошибка");return d}
+async function login(){try{const r=await fetch("/api/admin/login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({login:"Yang Kenov",password:$("pass").value})});const d=await r.json();if(!r.ok)throw Error(d.error);token=d.token;localStorage.ykToken=token;show()}catch(e){$("lm").textContent=e.message}}
+function show(){$("login").classList.add("hidden");$("app").classList.remove("hidden");load()}
+function logout(clear=true){token="";if(clear)localStorage.removeItem("ykToken");$("app").classList.add("hidden");$("login").classList.remove("hidden");$("pass").value=""}
+function tab(id,b){["music","video","photos","site"].forEach(x=>$(x).classList.toggle("hidden",x!==id));document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active")}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]))}
+let adminTrackQuery="";
+let adminTracks=[];
+function renderAdminTracks(){
+ const q=adminTrackQuery.trim().toLocaleLowerCase();
+ const rows=adminTracks.filter(t=>!q||`${t.title||""} ${t.artist||""} ${t.album||""}`.toLocaleLowerCase().includes(q));
+ $("tracks").innerHTML=rows.map(t=>`<div class="item trackAdminItem" id="track-${esc(t.id)}"><div><div class="trackMeta">${t.cover?`<img class="coverThumb" src="${esc(t.cover)}">`:`<div class="coverThumb"></div>`}<div><b>${esc(t.title||"Без названия")}</b><div class=muted>${esc(t.artist||"")}${t.album?" • "+esc(t.album):""}</div><div class=muted>${esc(t.src||"")}</div></div></div><audio class="trackPlayer" id="audio-${esc(t.id)}" controls preload="none" src="${esc(t.src||"")}"></audio></div><div class=actions><button type="button" class="small" onclick="toggleTrack('${t.id}')">▶ Слушать</button><button type="button" class="edit small" onclick="editTrack('${t.id}')">✏ Изменить</button><button type="button" class="danger small" onclick="delT('${t.id}')">Удалить</button></div></div>`).join("")||`<div class=muted>${q?"Ничего не найдено.":"Треков пока нет."}</div>`;
+}
+async function load(){
+ try{const d=await api("/api/admin/content");
+ adminTracks=d.tracks||[];renderAdminTracks();
+ $("videos").innerHTML=(d.videos||[]).map(v=>`<div class=item><div><b>${esc(v.title)}</b><div class=muted>${esc(v.youtubeId)}</div></div><div class=actions><button class=edit onclick="editVideo('${v.id}')">Изменить</button><button class=danger onclick="delV('${v.id}')">Удалить</button></div></div>`).join("")||"<div class=muted>Видео пока нет.</div>";
+ $("photoList").innerHTML=(d.photos||[]).map(p=>`<div class=item><div><img class=preview src="${esc(p.src)}"><b>${esc(p.title||"Без подписи")}</b></div><div class=actions><button class=edit onclick="editPhoto('${p.id}')">Изменить</button><button class=danger onclick="delP('${p.id}')">Удалить</button></div></div>`).join("")||"<div class=muted>Фотографий пока нет.</div>";
+ Object.entries(d.site||{}).forEach(([k,v])=>{const e=document.querySelector(`[name="${k}"]`);if(e)e.value=v||""});
+ }catch(e){$("msg").textContent=e.message}
+}
+tf.onsubmit=async e=>{e.preventDefault();try{await api("/api/admin/tracks",{method:"POST",body:new FormData(e.target)});e.target.reset();$("msg").textContent="Трек добавлен";load()}catch(x){$("msg").textContent=x.message}}
+vf.onsubmit=async e=>{e.preventDefault();try{await api("/api/admin/videos",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});e.target.reset();$("msg").textContent="Видео добавлено";load()}catch(x){$("msg").textContent=x.message}}
+pf.onsubmit=async e=>{e.preventDefault();try{await api("/api/admin/photos",{method:"POST",body:new FormData(e.target)});e.target.reset();$("msg").textContent="Фото добавлено";load()}catch(x){$("msg").textContent=x.message}}
+sf.onsubmit=async e=>{e.preventDefault();try{await api("/api/admin/site",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});$("msg").textContent="Информация сохранена. Обнови сайт.";load()}catch(x){$("msg").textContent=x.message}}
+
+async function editTrack(id){
+ const old=$("track-edit-"+id);if(old){old.remove();return}
+ const t=adminTracks.find(x=>x.id===id);if(!t)return;
+ const item=$("track-"+id),box=document.createElement("div");box.id="track-edit-"+id;box.className="editBox";
+ box.innerHTML=`<h3>Редактирование: ${esc(t.title||"Без названия")}</h3><div class="row"><div><label>Название</label><input id="et-title-${id}" value="${esc(t.title||"")}"></div><div><label>Исполнитель</label><input id="et-artist-${id}" value="${esc(t.artist||"")}"></div></div><label>Альбом</label><input id="et-album-${id}" value="${esc(t.album||"")}"><label>Новая обложка</label><input id="et-cover-${id}" type="file" accept="image/*"><label>Новый аудиофайл</label><input id="et-audio-${id}" type="file" accept="audio/*"><div class="actions"><button type="button" class="small" onclick="saveTrackEdit('${id}')">💾 Сохранить</button><button type="button" class="secondary small" onclick="document.getElementById('track-edit-${id}').remove()">Отмена</button></div>`;
+ item.appendChild(box);
+}
+let currentAdminAudio=null;
+function toggleTrack(id){const a=$("audio-"+id);if(!a)return;if(currentAdminAudio&&currentAdminAudio!==a){currentAdminAudio.pause();currentAdminAudio.currentTime=0}currentAdminAudio=a;if(a.paused)a.play().catch(e=>$('msg').textContent='Не удалось воспроизвести: '+e.message);else a.pause()}
+async function saveTrackEdit(id){try{const fd=new FormData();fd.append('title',$('et-title-'+id).value);fd.append('artist',$('et-artist-'+id).value);fd.append('album',$('et-album-'+id).value);const c=$('et-cover-'+id),a=$('et-audio-'+id);if(c.files[0])fd.append('cover',c.files[0]);if(a.files[0])fd.append('audio',a.files[0]);$('msg').textContent='Сохраняю...';await api('/api/admin/tracks/'+encodeURIComponent(id),{method:'PUT',body:fd});$('msg').textContent='✓ Трек сохранён';await load()}catch(e){$('msg').textContent='Ошибка сохранения: '+e.message}}
+
+async function editVideo(id){
+ const d=await api("/api/admin/content"),v=d.videos.find(x=>x.id===id);if(!v)return;
+ const title=prompt("Название видео:",v.title);if(title===null)return;
+ const youtube=prompt("YouTube ссылка или ID:",v.youtubeId);if(youtube===null)return;
+ try{await api("/api/admin/videos/"+id,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({title,youtube})});$("msg").textContent="Видео изменено";load()}catch(e){$("msg").textContent=e.message}
+}
+async function editPhoto(id){
+ const d=await api("/api/admin/content"),p=d.photos.find(x=>x.id===id);if(!p)return;
+ const title=prompt("Подпись:",p.title||"");if(title===null)return;
+ const fd=new FormData();fd.append("title",title);
+ try{await api("/api/admin/photos/"+id,{method:"PUT",body:fd});$("msg").textContent="Фото изменено";load()}catch(e){$("msg").textContent=e.message}
+}
+async function delT(id){if(confirm("Удалить этот трек?")){try{await api("/api/admin/tracks/"+id,{method:"DELETE"});load()}catch(e){$("msg").textContent=e.message}}}
+async function delV(id){if(confirm("Удалить это видео?")){try{await api("/api/admin/videos/"+id,{method:"DELETE"});load()}catch(e){$("msg").textContent=e.message}}}
+async function delP(id){if(confirm("Удалить это фото?")){try{await api("/api/admin/photos/"+id,{method:"DELETE"});load()}catch(e){$("msg").textContent=e.message}}}
+$("adminTrackSearch").addEventListener("input",e=>{adminTrackQuery=e.target.value;renderAdminTracks();});
+if(token) show(); else logout(false);
+</script></body></html>
